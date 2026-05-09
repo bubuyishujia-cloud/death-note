@@ -1,0 +1,60 @@
+.welcome-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.welcome-content {
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+.death-title {
+  font-size: 5rem;
+  margin-bottom: 3rem;
+  font-weight: 900;
+  color: #ff0000;
+  text-shadow:
+    0 0 10px #ff0000,
+    0 0 20px #ff0000,
+    0 0 30px #ff0000,
+    3px 3px 10px rgba(0, 0, 0, 0.8);
+  letter-spacing: 0.5rem;
+}
+
+.enter-button {
+  padding: 1.2rem 4rem;
+  font-size: 1.3rem;
+  background: #000;
+  color: #fff;
+  border: 2px solid #ff0000;
+  border-radius: 0;
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+  letter-spacing: 0.3rem;
+}
+
+.enter-button:hover {
+  background: #ff0000;
+  color: #000;
+  box-shadow: 0 0 30px rgba(255, 0, 0, 0.8);
+  transform: scale(1.05);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
